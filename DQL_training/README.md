@@ -22,7 +22,7 @@
         1. [X] Ⅰ.  Navigation foundations
         2. [X] Ⅱ.  Business comparisons
         3. [X] Ⅲ. First, last, Nth value
-        4. [ ] Ⅳ. Advanced navigation engineering
+        4. [X] Ⅳ. Advanced navigation engineering
         5. [ ] Ⅴ. Integrated SC investigations
         6. [ ] Ⅵ. Independent engineering challenges
     3. [ ] c.  Window frames & running calculations
