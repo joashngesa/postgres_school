@@ -23,11 +23,10 @@
         2. [X] Ⅱ.  Business comparisons
         3. [X] Ⅲ. First, last, Nth value
         4. [X] Ⅳ. Advanced navigation engineering
-        5. [ ] Ⅴ. Integrated SC investigations
-        6. [ ] Ⅵ. Independent engineering challenges
-    3. [ ] c.  Window frames & running calculations
-    4. [ ] d.  Advanced temporal comparative analysis
-    5. [ ] e. Integrated SC window engineering
+        5. [X] Ⅴ. Integrated SC investigations
+        6. [X] Ⅵ. Independent engineering challenges
+    3. [ ] c.  Advanced temporal comparative analysis
+    4. [ ] d. Integrated SC window engineering
 7. [ ] 7. DDL: designing database structures
 8. [ ] 8. Data modelling for data engineering
 9. [ ] 9. DML:  Loading & modifying data
